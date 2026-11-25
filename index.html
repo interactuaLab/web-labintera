@@ -1,430 +1,1196 @@
 <!DOCTYPE html>
-<html class="light" lang="es">
+
+<html lang="es">
 
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <!--Icon carga el icono en la pagina web-->
-  <link rel="icon" type="image/png" href="images/icon.png">
-  <title>INTERACTUA | Transformación Digital con IA</title>
-  <meta name="description"
-    content="INTERACTUA – Llevamos tu marca al siguiente nivel con soluciones digitales inteligentes: IA, drones, diseño web, estrategia comercial y producción audiovisual." />
-  <!-- Material Symbols -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+  <meta content="web_standard" name="shell-type" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;display=swap"
     rel="stylesheet" />
-  <!-- Google Fonts: Inter & Montserrat -->
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
     rel="stylesheet" />
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          "colors": {
-            "tertiary-fixed-dim": "#ffb59d",
-            "on-primary-fixed": "#001b3e",
-            "on-surface": "#131c27",
-            "tertiary-container": "#c53c00",
-            "surface-container-high": "#e0e9f8",
-            "on-surface-variant": "#414753",
-            "surface-variant": "#dae3f2",
-            "surface": "#f8f9ff",
-            "outline-variant": "#c1c6d5",
-            "surface-container-highest": "#dae3f2",
-            "primary": "#0053a6",
-            "on-tertiary": "#ffffff",
-            "surface-dim": "#d2dbea",
-            "secondary-fixed-dim": "#bec7d6",
-            "secondary": "#565f6c",
-            "on-background": "#131c27",
-            "primary-fixed": "#d6e3ff",
-            "on-error": "#ffffff",
-            "background": "#f8f9ff",
-            "inverse-on-surface": "#eaf1ff",
-            "on-tertiary-fixed": "#390b00",
-            "on-primary-container": "#ebefff",
-            "inverse-primary": "#aac7ff",
-            "outline": "#727784",
-            "surface-bright": "#f8f9ff",
-            "surface-container-lowest": "#ffffff",
-            "on-secondary-fixed": "#131c27",
-            "on-secondary-container": "#5a6370",
-            "on-tertiary-fixed-variant": "#842500",
-            "on-primary-fixed-variant": "#00458d",
-            "on-primary": "#ffffff",
-            "on-secondary-fixed-variant": "#3e4754",
-            "surface-container": "#e5eefe",
-            "secondary-fixed": "#dae3f2",
-            "primary-container": "#046bd2",
-            "surface-tint": "#005db8",
-            "error-container": "#ffdad6",
-            "inverse-surface": "#28313d",
-            "tertiary-fixed": "#ffdbd0",
-            "error": "#ba1a1a",
-            "on-secondary": "#ffffff",
-            "surface-container-low": "#eef4ff",
-            "primary-fixed-dim": "#aac7ff",
-            "on-error-container": "#93000a",
-            "secondary-container": "#d7e0f0",
-            "tertiary": "#9b2e00",
-            "on-tertiary-container": "#ffebe5"
-          },
-          "borderRadius": {
-            "DEFAULT": "0.25rem",
-            "lg": "0.5rem",
-            "xl": "0.75rem",
-            "full": "9999px"
-          },
-          "fontFamily": {
-            "headline": ["Inter"],
-            "body": ["Inter"],
-            "label": ["Inter"],
-            "brand": ["Montserrat"]
-          }
-        },
-      },
-    }
-  </script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+
   <style>
-    body {
-      font-family: 'Inter', sans-serif;
-      -webkit-font-smoothing: antialiased;
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
     }
 
-    .material-symbols-outlined {
-      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-    }
-
-    .glass-nav {
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-    }
-
-    .hero-gradient {
-      background: linear-gradient(135deg, rgba(0, 83, 166, 0.95) 0%, rgba(4, 107, 210, 0.85) 100%);
-    }
-
-    #mobile-menu {
+    ::-webkit-scrollbar {
       display: none;
     }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script
+    id="tailwind-config">tailwind.config = { "darkMode": "class", "theme": { "extend": { "colors": { "on-secondary-fixed-variant": "#46464a", "primary-container": "#1d4ed8", "error": "#ba1a1a", "on-surface": "#1a1c1c", "outline": "#747686", "on-surface-variant": "#434655", "secondary-fixed-dim": "#c7c6ca", "on-secondary": "#ffffff", "background": "#f9f9f8", "surface-variant": "#e2e2e2", "surface": "#f9f9f8", "inverse-surface": "#2f3130", "tertiary": "#3e4551", "on-background": "#1a1c1c", "on-primary-container": "#cad3ff", "secondary": "#5e5e62", "on-tertiary-container": "#ced5e5", "on-primary-fixed": "#001551", "on-tertiary-fixed-variant": "#404754", "on-tertiary": "#ffffff", "on-secondary-container": "#646468", "on-tertiary-fixed": "#151c27", "surface-container-low": "#f3f4f3", "tertiary-container": "#555c69", "on-primary": "#ffffff", "primary-fixed-dim": "#b7c4ff", "on-error-container": "#93000a", "error-container": "#ffdad6", "primary": "#0037b0", "surface-container-high": "#e8e8e7", "surface-container": "#eeeeed", "on-error": "#ffffff", "surface-tint": "#2151da", "outline-variant": "#c4c5d7", "secondary-container": "#e3e2e6", "surface-bright": "#f9f9f8", "surface-container-highest": "#e2e2e2", "inverse-on-surface": "#f1f1f0", "inverse-primary": "#b7c4ff", "on-primary-fixed-variant": "#0039b5", "tertiary-fixed": "#dce2f3", "secondary-fixed": "#e3e2e6", "primary-fixed": "#dce1ff", "surface-dim": "#dadad9", "on-secondary-fixed": "#1b1b1f", "tertiary-fixed-dim": "#c0c7d6", "surface-container-lowest": "#ffffff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "2rem", "margin": "4rem", "margin-mobile": "1.5rem", "space-md": "1.25rem", "gutter-mobile": "1rem", "space-sm": "0.75rem", "space-xs": "0.375rem", "space-lg": "2.5rem", "space-xl": "5rem" }, "fontFamily": { "headline-md": ["Hanken Grotesk"], "display-mobile": ["Hanken Grotesk"], "headline-sm": ["Hanken Grotesk"], "body-sm": ["Hanken Grotesk"], "body-md": ["Hanken Grotesk"], "label-md": ["Hanken Grotesk"], "headline-lg-mobile": ["Hanken Grotesk"], "label-sm": ["Hanken Grotesk"], "display": ["Hanken Grotesk"], "body-lg": ["Hanken Grotesk"], "headline-lg": ["Hanken Grotesk"] }, "fontSize": { "headline-md": ["2rem", { "lineHeight": "1.25", "letterSpacing": "-0.02em", "fontWeight": "500" }], "display-mobile": ["2.75rem", { "lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "600" }], "headline-sm": ["1.5rem", { "lineHeight": "1.3", "letterSpacing": "-0.015em", "fontWeight": "500" }], "body-sm": ["0.875rem", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }], "body-md": ["1rem", { "lineHeight": "1.6", "letterSpacing": "-0.005em", "fontWeight": "400" }], "label-md": ["0.875rem", { "lineHeight": "1.2", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-lg-mobile": ["2rem", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600" }], "label-sm": ["0.75rem", { "lineHeight": "1.2", "letterSpacing": "0.06em", "fontWeight": "600" }], "display": ["4.5rem", { "lineHeight": "1.05", "letterSpacing": "-0.035em", "fontWeight": "600" }], "body-lg": ["1.25rem", { "lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400" }], "headline-lg": ["3rem", { "lineHeight": "1.15", "letterSpacing": "-0.03em", "fontWeight": "600" }] } } } }</script>
+  <title>INTERACTUA | Tecnología y estrategia aplicada a negocios</title>
+  <link href="images/icon.png" rel="icon" type="image/png" />
+  <meta
+    content="INTERACTUA integra inteligencia artificial, diseño y desarrollo web, creatividad, estrategia comercial y menús digitales animados para resolver necesidades reales de negocio."
+    name="description" />
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 6rem
+    }
 
-    #mobile-menu.open {
-      display: block;
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important
+      }
+    }
+
+    svg {
+      max-width: 100%;
+      height: auto
+    }
+
+    /* Inter @font-face – mismos archivos locales que studio-creativo.html */
+    /* cyrillic-ext */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+      unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F
+    }
+
+    /* cyrillic */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116
+    }
+
+    /* greek-ext */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+      unicode-range: U+1F00-1FFF
+    }
+
+    /* greek */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+      unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF
+    }
+
+    /* vietnamese */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB
+    }
+
+    /* latin-ext */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF
+    }
+
+    /* latin */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 300;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD
+    }
+
+    /* weight 400 */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+      unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+      unicode-range: U+1F00-1FFF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+      unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD
+    }
+
+    /* weight 500 */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+      unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+      unicode-range: U+1F00-1FFF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+      unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD
+    }
+
+    /* weight 600 */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+      unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+      unicode-range: U+1F00-1FFF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+      unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD
+    }
+
+    /* weight 700 */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+      unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+      unicode-range: U+1F00-1FFF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+      unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+      unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url(fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD
+    }
+
+    /* Logo igual que studio-creativo.html */
+    .nav-home-logo {
+      height: 2rem;
+      width: auto;
+      max-width: none;
+      object-fit: contain;
+      display: block
+    }
+
+    @media(min-width:640px) {
+      .nav-home-logo {
+        height: 2.5rem
+      }
     }
   </style>
+  <style>
+    /* INTERACTUA — Hero panorámico con animación de fondo */
+    .home-hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      min-height: 760px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(ellipse at 50% 48%, rgba(147, 177, 225, .20) 0%, rgba(235, 241, 250, .12) 42%, transparent 72%),
+        linear-gradient(115deg, #f7f9fc 0%, #edf2f9 48%, #f7f9fc 100%);
+    }
+
+    .home-hero-copy {
+      position: relative;
+      z-index: 2;
+      width: min(100%, 980px);
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 8rem 1.5rem;
+      text-align: center;
+    }
+
+    .home-hero-copy h1 {
+      color: #172033;
+      text-wrap: balance;
+      text-shadow: none
+    }
+
+    .home-hero-copy p {
+      color: #536176;
+      margin-left: auto;
+      margin-right: auto;
+      text-shadow: none
+    }
+
+    .home-hero-copy .font-label-sm {
+      color: #5475a7
+    }
+
+    .home-hero-copy .flex.items-center.gap-space-xs.mb-space-md {
+      justify-content: center
+    }
+
+    .home-hero-copy .flex.flex-wrap.items-center {
+      justify-content: center
+    }
+
+    .home-orbit {
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: .48;
+      pointer-events: none;
+      overflow: hidden;
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    }
+
+    .home-orbit svg {
+      width: min(138vw, 1650px);
+      height: auto;
+      max-width: none;
+      flex: none;
+      margin: 0;
+      overflow: visible;
+      filter: drop-shadow(0 0 34px rgba(59, 130, 246, .24));
+    }
+
+    .home-orbit .orbit-ring {
+      stroke: #648bc5;
+      stroke-width: .65;
+      stroke-dasharray: 2.2 3;
+      animation: spin-slow 24s linear infinite;
+      transform-origin: center
+    }
+
+    .home-orbit .orbit-ring-outer {
+      stroke: #a9bddb;
+      stroke-width: .45;
+      opacity: .75;
+      stroke-dasharray: 1.5 4.5;
+      animation: spin-reverse 36s linear infinite;
+      transform-origin: center
+    }
+
+    .home-orbit .node-core {
+      fill: #648bc5;
+      animation: pulse-glow 3.5s ease-in-out infinite alternate;
+      transform-origin: center
+    }
+
+    .home-orbit .orbit-dot {
+      fill: #8ba9d5;
+      animation: orbit-satellite 6s ease-in-out infinite;
+      transform-origin: center
+    }
+
+    .home-orbit .corner-tick {
+      stroke: #a9bddb;
+      stroke-width: .55;
+      stroke-linecap: round;
+      opacity: .8
+    }
+
+    @keyframes spin-slow {
+      from {
+        transform: rotate(0)
+      }
+
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    @keyframes spin-reverse {
+      from {
+        transform: rotate(360deg)
+      }
+
+      to {
+        transform: rotate(0)
+      }
+    }
+
+    @keyframes pulse-glow {
+      0% {
+        transform: scale(.92);
+        opacity: .85
+      }
+
+      100% {
+        transform: scale(1.08);
+        opacity: 1;
+        filter: drop-shadow(0 0 8px rgba(100, 139, 197, .45))
+      }
+    }
+
+    @keyframes orbit-satellite {
+
+      0%,
+      100% {
+        transform: rotate(0) translateX(36px) rotate(0)
+      }
+
+      50% {
+        transform: rotate(180deg) translateX(36px) rotate(-180deg)
+      }
+    }
+
+    .service-card {
+      min-height: 245px;
+      border: 1px solid #e2e5ec;
+      background: #fff;
+      padding: 1.6rem;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease
+    }
+
+    .service-card:hover {
+      border-color: #9bb5f5;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(20, 38, 75, .07)
+    }
+
+    .service-card-number {
+      font-size: .78rem;
+      letter-spacing: .12em;
+      font-weight: 700;
+      color: #1d4ed8
+    }
+
+    .service-card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #1d4ed8;
+      margin-top: 1.5rem
+    }
+
+    @media(max-width:1023px) {
+      .home-hero {
+        min-height: 690px
+      }
+
+      .home-orbit {
+        opacity: .38
+      }
+
+      .home-orbit svg {
+        width: 175vw
+      }
+
+      .home-hero-copy {
+        max-width: 850px;
+        padding: 7rem 1.25rem
+      }
+    }
+
+    @media(max-width:639px) {
+      .home-hero {
+        min-height: 680px
+      }
+
+      .home-orbit {
+        opacity: .28
+      }
+
+      .home-orbit svg {
+        width: 220vw
+      }
+
+      .home-hero-copy {
+        padding: 7rem 1.15rem
+      }
+
+      .home-hero-copy h1 {
+        font-size: 2.25rem;
+        line-height: 1.12
+      }
+
+      .home-hero-copy p {
+        font-size: 1rem;
+        line-height: 1.65
+      }
+
+      .service-card {
+        min-height: 215px;
+        padding: 1.25rem
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      .home-orbit *,
+      .service-card {
+        animation: none !important;
+        transition: none !important
+      }
+    }
+  </style>
+
 </head>
 
-<body class="bg-surface text-on-surface">
-  <!-- TopNavBar -->
-  <nav
-    class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(19,28,39,0.04)]">
+<body
+  class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+
+  <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(19,28,39,0.04)]">
     <div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
-      <a href="index.html"
-        class="text-xl font-bold tracking-tighter text-slate-900 dark:text-white font-brand flex items-center gap-2">
-        <span
-          class="w-8 h-8 bg-gradient-to-br from-primary to-primary-container rounded-lg flex items-center justify-center text-white text-xs font-bold">ia</span>
-        INTERACTUA
+
+      <a href="index.html" aria-label="INTERACTUA - Inicio" class="flex items-center shrink-0">
+        <img src="images/LC1 (2).png" alt="INTERACTUA" width="848" height="185" class="nav-home-logo" />
       </a>
-      <div class="hidden lg:flex items-center space-x-6">
-        <a class="font-sans tracking-tight text-sm font-bold text-blue-600 border-b-2 border-blue-600 pb-0.5 transition-colors duration-300"
-          href="index.html">Inicio</a>
-        <a class="font-sans tracking-tight text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors duration-300"
-          href="ia-para-negocios.html">IA para Negocios</a>
-        <a class="font-sans tracking-tight text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors duration-300"
-          href="tomas-de-altura.html">Tomas de Altura</a>
-        <a class="font-sans tracking-tight text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors duration-300"
-          href="diseno-web.html">Diseño Web</a>
-        <a class="font-sans tracking-tight text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors duration-300"
-          href="estrategia-comercial.html">Estrategia Comercial</a>
-        <a class="font-sans tracking-tight text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors duration-300"
-          href="studio-creativo.html">Studio Creativo</a>
+
+      <div class="hidden lg:flex items-center space-x-5 text-base font-medium">
+
+        <a class="text-blue-600 font-bold border-b-2 border-blue-600 pb-0.5" href="index.html">Inicio</a>
+
+        <div class="relative group">
+          <button
+            class="text-slate-600 hover:text-blue-600 transition-colors flex items-center gap-1 text-base font-medium bg-transparent border-none cursor-pointer p-0">
+            Servicios <span class="text-xs">⌄</span>
+          </button>
+
+          <div
+            class="absolute left-0 top-full mt-2 w-56 bg-white border border-slate-100 rounded-xl shadow-lg p-2 flex flex-col gap-0.5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+            <a class="rounded-lg px-3 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition-colors"
+              href="ia-para-negocios.html">Inteligencia Artificial</a>
+            <a class="rounded-lg px-3 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition-colors"
+              href="diseno-web.html">Diseño y Desarrollo Web</a>
+            <a class="rounded-lg px-3 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition-colors"
+              href="estrategia-comercial.html">Estrategia Comercial</a>
+            <a class="rounded-lg px-3 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition-colors"
+              href="studio-creativo.html">Studio Creativo</a>
+            <a class="rounded-lg px-3 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition-colors"
+              href="pantalla-viva.html">Pantalla Viva</a>
+          </div>
+        </div>
+
+        <a class="text-slate-600 hover:text-blue-600 transition-colors" href="#filosofia">Filosofía</a>
+        <a class="text-slate-600 hover:text-blue-600 transition-colors" href="#contacto">Contacto</a>
       </div>
-      <div class="flex items-center gap-4">
-        <a href="https://wa.me/573508485527" target="_blank"
-          class="bg-primary hover:bg-primary-container text-white px-6 py-2 rounded-xl text-sm font-medium transition-all scale-95 active:scale-90 hidden sm:block">
-          Conversemos
-        </a>
-        <button id="menu-toggle" class="lg:hidden flex flex-col gap-1.5 p-2" aria-label="Menú">
-          <span class="w-6 h-0.5 bg-slate-700 block transition-all"></span>
-          <span class="w-6 h-0.5 bg-slate-700 block transition-all"></span>
-          <span class="w-6 h-0.5 bg-slate-700 block transition-all"></span>
+
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/573132166717" target="_blank" rel="noopener noreferrer"
+          class="bg-primary hover:bg-primary-container text-white px-5 py-2.5 rounded-full font-semibold text-sm transition-all duration-300 active:scale-95 shadow-md hidden sm:block">Conversemos</a>
+
+        <button id="menu-toggle-home" class="lg:hidden p-2 flex flex-col gap-1.5">
+          <span class="w-6 h-0.5 bg-slate-700 block"></span>
+          <span class="w-6 h-0.5 bg-slate-700 block"></span>
+          <span class="w-6 h-0.5 bg-slate-700 block"></span>
         </button>
       </div>
     </div>
-    <!-- Mobile Menu -->
-    <div id="mobile-menu" class="lg:hidden bg-white border-t border-slate-100 px-6 py-4 space-y-3">
-      <a class="block text-sm font-bold text-blue-600 py-2" href="index.html">Inicio</a>
-      <a class="block text-sm font-medium text-slate-600 hover:text-blue-600 py-2" href="ia-para-negocios.html">IA para
-        Negocios</a>
-      <a class="block text-sm font-medium text-slate-600 hover:text-blue-600 py-2" href="tomas-de-altura.html">Tomas de
-        Altura</a>
-      <a class="block text-sm font-medium text-slate-600 hover:text-blue-600 py-2" href="diseno-web.html">Diseño Web</a>
-      <a class="block text-sm font-medium text-slate-600 hover:text-blue-600 py-2"
+
+    <div id="mobile-menu-home" class="lg:hidden bg-white border-t border-slate-100 px-6 py-4 space-y-3 hidden"
+      style="font-family:'Inter',sans-serif;">
+      <a class="block text-sm py-2 text-slate-600 hover:text-blue-600 transition-colors" href="index.html">Inicio</a>
+      <a class="block text-sm py-2 text-slate-600 hover:text-blue-600 transition-colors"
+        href="ia-para-negocios.html">Inteligencia Artificial</a>
+      <a class="block text-sm py-2 text-slate-600 hover:text-blue-600 transition-colors" href="diseno-web.html">Diseño y
+        Desarrollo Web</a>
+      <a class="block text-sm py-2 text-slate-600 hover:text-blue-600 transition-colors"
         href="estrategia-comercial.html">Estrategia Comercial</a>
-      <a class="block text-sm font-medium text-slate-600 hover:text-blue-600 py-2" href="studio-creativo.html">Studio
-        Creativo</a>
-      <a href="https://wa.me/573508485527" target="_blank"
-        class="w-full block text-center bg-primary text-white px-6 py-2.5 rounded-xl text-sm font-medium mt-2">Conversemos</a>
+      <a class="block text-sm py-2 text-slate-600 hover:text-blue-600 transition-colors"
+        href="studio-creativo.html">Studio Creativo</a>
+      <a class="block text-sm py-2 text-slate-600 hover:text-blue-600 transition-colors"
+        href="pantalla-viva.html">Pantalla Viva</a>
+      <a class="block text-sm py-2 text-slate-600 hover:text-blue-600 transition-colors" href="#filosofia">Filosofía</a>
+      <a class="block text-sm py-2 text-slate-600 hover:text-blue-600 transition-colors" href="#contacto">Contacto</a>
     </div>
   </nav>
-  <main>
-    <!-- Hero Section -->
-    <section class="relative min-h-[921px] flex items-center pt-16 overflow-hidden">
-      <div class="absolute inset-0 z-0">
-        <img alt="Transformación Digital con IA" class="w-full h-full object-cover" <img
-          src="images/Digital transformation.png" alt="Transformación digítal en pantalla"
-          class="w-full h-full object-cover" />
 
-        <div class="absolute inset-0 hero-gradient mix-blend-multiply"></div>
-      </div>
-      <div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
-        <div class="max-w-3xl">
-          <span class="label-md uppercase tracking-[0.2em] text-blue-200 font-bold mb-6 block">Innovación y
-            Futuro</span>
-          <h1 class="text-6xl md:text-8xl font-extrabold text-white tracking-tight leading-[0.95] mb-8 font-headline">
-            Transformación <br />Digital con IA.
+
+  <main class="w-full pt-20 bg-surface">
+    <div class="flex flex-col w-full">
+      <!-- HERO EDITORIAL -->
+      <section class="home-hero w-full px-margin-mobile md:px-margin">
+        <div aria-hidden="true" class="home-orbit"><svg class="w-12 h-12 sm:w-14 sm:h-14" fill="none" height="100%"
+            viewBox="0 0 120 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <style>
+                .orbit-ring {
+                  stroke: #1d4ed8;
+                  stroke-width: 1.5;
+                  stroke-dasharray: 6 8;
+                  animation: spin-slow 24s linear infinite;
+                  transform-origin: center;
+                }
+
+                .orbit-ring-outer {
+                  stroke: #94a3b8;
+                  stroke-width: 1;
+                  opacity: 0.4;
+                  stroke-dasharray: 4 12;
+                  animation: spin-reverse 36s linear infinite;
+                  transform-origin: center;
+                }
+
+                .node-core {
+                  fill: #1d4ed8;
+                  animation: pulse-glow 3.5s ease-in-out infinite alternate;
+                  transform-origin: center;
+                }
+
+                .orbit-dot {
+                  fill: #1d4ed8;
+                  animation: orbit-satellite 6s ease-in-out infinite;
+                  transform-origin: center;
+                }
+
+                .corner-tick {
+                  stroke: #0f172a;
+                  stroke-width: 1.5;
+                  stroke-linecap: round;
+                  opacity: 0.75;
+                }
+
+                @keyframes spin-slow {
+                  from {
+                    transform: rotate(0deg);
+                  }
+
+                  to {
+                    transform: rotate(360deg);
+                  }
+                }
+
+                @keyframes spin-reverse {
+                  from {
+                    transform: rotate(360deg);
+                  }
+
+                  to {
+                    transform: rotate(0deg);
+                  }
+                }
+
+                @keyframes pulse-glow {
+                  0% {
+                    transform: scale(0.92);
+                    opacity: 0.85;
+                  }
+
+                  100% {
+                    transform: scale(1.08);
+                    opacity: 1;
+                    filter: drop-shadow(0 0 8px rgba(29, 78, 216, 0.45));
+                  }
+                }
+
+                @keyframes orbit-satellite {
+
+                  0%,
+                  100% {
+                    transform: rotate(0deg) translateX(36px) rotate(0deg);
+                  }
+
+                  50% {
+                    transform: rotate(180deg) translateX(36px) rotate(-180deg);
+                  }
+                }
+              </style>
+            </defs>
+            <!-- Editorial Framing Markers (Focus / Technical rigor) -->
+            <path class="corner-tick" d="M 12 24 L 12 12 L 24 12"></path>
+            <path class="corner-tick" d="M 108 24 L 108 12 L 96 12"></path>
+            <path class="corner-tick" d="M 12 96 L 12 108 L 24 108"></path>
+            <path class="corner-tick" d="M 108 96 L 108 108 L 96 108"></path>
+            <!-- Outer Ambient Calibration Ring -->
+            <circle class="orbit-ring-outer" cx="60" cy="60" r="46"></circle>
+            <!-- Dynamic Precision Orbital Ring -->
+            <circle class="orbit-ring" cx="60" cy="60" r="36"></circle>
+            <!-- Strategic Coordinate Crosshairs -->
+            <line stroke="#64748b" stroke-linecap="round" stroke-width="1" x1="60" x2="60" y1="16" y2="22"></line>
+            <line stroke="#64748b" stroke-linecap="round" stroke-width="1" x1="60" x2="60" y1="98" y2="104"></line>
+            <line stroke="#64748b" stroke-linecap="round" stroke-width="1" x1="16" x2="22" y1="60" y2="60"></line>
+            <line stroke="#64748b" stroke-linecap="round" stroke-width="1" x1="98" x2="104" y1="60" y2="60"></line>
+            <!-- Orbiting Node (Technology & Motion) -->
+            <circle class="orbit-dot" cx="60" cy="60" r="3.5"></circle>
+            <!-- Central Intelligence Monogram Symbol (Geometric Interlocking "I" & Diamond Node) -->
+            <circle cx="60" cy="60" fill="#eff6ff" r="14" stroke="#bfdbfe" stroke-width="1"></circle>
+            <rect class="node-core" height="20" rx="3.5" width="7" x="56.5" y="50"></rect>
+            <!-- Subtle center pulse point -->
+            <circle cx="60" cy="60" fill="#ffffff" r="2.5"></circle>
+          </svg></div>
+        <div class="home-hero-copy">
+          <div class="flex items-center gap-space-xs mb-space-md">
+            <span class="inline-block w-2 h-2 rounded-full bg-primary"></span>
+            <span
+              class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">Tecnología
+              · Diseño · Estrategia</span>
+          </div>
+          <h1
+            class="font-headline-lg text-headline-lg lg:text-display text-on-surface leading-[1.04] tracking-tight mb-space-lg">
+            Tecnología que convierte ideas en <span class="text-primary">soluciones útiles.</span>
           </h1>
-          <p class="text-xl md:text-2xl text-blue-50/80 leading-relaxed max-w-2xl font-light mb-12">
-            Creamos páginas web prácticas, contenido en video para tus redes y te asesoramos en la implementación de IA
-            para tu empresa, sin complicaciones.
+          <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed mb-space-lg">
+            Integramos inteligencia artificial, desarrollo web, creatividad y estrategia comercial para transformar
+            necesidades de negocio en soluciones concretas que generan valor.
           </p>
-          <div class="flex flex-col sm:flex-row gap-6">
-            <a href="ia-para-negocios.html"
-              class="bg-surface-container-lowest text-primary px-8 py-4 rounded-xl font-bold text-lg hover:bg-white transition-all shadow-lg active:scale-95 text-center">
-              Comenzar Proyecto
-            </a>
-            <button
-              class="text-white flex items-center gap-3 font-semibold text-lg hover:translate-x-2 transition-transform">
-              Ver Portafolio
-              <span class="material-symbols-outlined">arrow_forward</span>
-            </button>
+          <div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+            <a class="inline-flex items-center justify-center bg-primary text-on-primary px-space-md py-space-sm rounded-lg font-label-md text-label-md tracking-wider uppercase hover:bg-primary-container transition-colors"
+              href="https://wa.me/573132166717" rel="noopener noreferrer" target="_blank">Hablemos de tu proyecto <span
+                class="material-symbols-outlined text-[18px] ml-space-xs">arrow_forward</span></a>
+            <a class="inline-flex items-center gap-space-xs font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary py-space-sm"
+              href="#capacidades">Explorar servicios <span
+                class="material-symbols-outlined text-[18px]">south</span></a>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="py-32 bg-surface">
-      <div class="max-w-7xl mx-auto px-8">
-        <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
-          <div class="max-w-2xl">
-            <h2 class="text-4xl md:text-5xl font-bold tracking-tighter text-on-surface mb-6">Excelencia en cada píxel.
-            </h2>
-            <p class="text-lg text-on-surface-variant">Unimos buenas ideas y herramientas digitales
-              simples para crear experiencias que de verdad atraen clientes a tu negocio.</p>
-          </div>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          <!-- Service Card 1 -->
-          <a href="diseno-web.html"
-            class="group relative bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_30px_rgba(19,28,39,0.04)] transition-all hover:-translate-y-2 block">
-            <div class="h-48 mb-8 rounded-lg overflow-hidden">
-              <img alt="Diseño Web"
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                src="images/diseño_web.jpg" alt="Diseño Web" class="w-full h-full object-cover" />
-              <!-- Freepics -->
-
-            </div>
-
-            <h3 class="text-xl font-bold mb-3">Diseño web práctico y funcional</h3>
-            <p class="text-on-surface-variant text-sm leading-relaxed">Navegación sencilla y sin enredos, centrada en
-              hacerle la vida fácil a tu cliente.</p>
-          </a>
-          <!-- Service Card 2 -->
-          <a href="studio-creativo.html"
-            class="group relative bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_30px_rgba(19,28,39,0.04)] transition-all hover:-translate-y-2 block">
-            <div class="h-48 mb-8 rounded-lg overflow-hidden">
-              <img alt="Motion Graphics"
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                src="images/Motions.jpg" alt="Motions Graphics" class="w-full h-full object-cover" />
-              <!-- Freepics -->
-
-            </div>
-            <h3 class="text-xl font-bold mb-3">Animación de Piezas y Video para Redes</h3>
-            <p class="text-on-surface-variant text-sm leading-relaxed">Comerciales cortos y animación de piezas para
-              darle vida a tu marca
-              en internet.</p>
-          </a>
-          <!-- Service Card 3 -->
-          <a href="estrategia-comercial.html"
-            class="group relative bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_30px_rgba(19,28,39,0.04)] transition-all hover:-translate-y-2 block">
-
-            <div class="h-48 mb-8 rounded-lg overflow-hidden">
-              <img src="images/marketing.png" alt="Estrategia comercial en pantalla"
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-            </div>
-
-            <h3 class="text-xl font-bold mb-3">Estrategia Comercial</h3>
-
-            <p class="text-on-surface-variant text-sm leading-relaxed">
-              Desarrollo de Canales de distribución y entrenamiento de equipos comerciales y de servicio.
-            </p>
-
-          </a>
-          <!-- Service Card 4 -->
-          <a href="tomas-de-altura.html"
-            class="group relative bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_30px_rgba(19,28,39,0.04)] transition-all hover:-translate-y-2 block">
-            <div class="h-48 mb-8 rounded-lg overflow-hidden">
-              <img alt="Tomas de Altura con Drones"
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                src="images/drone.jpg" alt="Drone en ciudad" class="w-full h-full object-cover" />
-
-            </div>
-            <h3 class="text-xl font-bold mb-3">Impacto Aéreo con Drones</h3>
-            <p class="text-on-surface-variant text-sm leading-relaxed">Muestra tu negocio desde arriba con tomas rápidas
-              y ángulos que captan la atención de tus clientes.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-    <!-- AI Section (Expanded) -->
-    <section class="py-32 bg-surface-container-low overflow-hidden relative">
-      <div class="max-w-7xl mx-auto px-8 relative z-10">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          <div>
-            <div
-              class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold uppercase tracking-widest mb-8">
-              <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">bolt</span>
-              Nuevas Capacidades
-            </div>
-            <h2 class="text-4xl md:text-6xl font-bold tracking-tight text-on-surface mb-8 leading-[1.1] font-headline">
-              Asesoría en IA para <br /><span class="text-primary">Pequeñas Empresas.</span>
-            </h2>
-            <p class="text-xl text-on-surface-variant mb-12 leading-relaxed font-light">
-              Acercamos las herramientas digitales a tu negocio para que trabajes de forma más práctica y organizada. No
-              necesitas un departamento de sistemas para aprovechar la tecnología a tu favor.
-            </p>
-            <div class="space-y-8">
-              <div class="flex gap-6 items-start">
-                <div
-                  class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 text-primary">
-                  <span class="material-symbols-outlined">auto_mode</span>
-                </div>
-                <div>
-                  <h4 class="text-lg font-bold mb-2">Automatización de tareas</h4>
-                  <p class="text-on-surface-variant text-sm">Ahorra tiempo en tu equipo delegando los trabajos
-                    repetitivos del día a día a herramientas sencillas de inteligencia artificial.</p>
-                </div>
-              </div>
-              <div class="flex gap-6 items-start">
-                <div
-                  class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 text-primary">
-                  <span class="material-symbols-outlined">analytics</span>
-                </div>
-                <div>
-                  <h4 class="text-lg font-bold mb-2">Diagnóstico y mejora del negocio
-                  </h4>
-                  <p class="text-on-surface-variant text-sm">Encuentra oportunidades reales en tu empresa revisando tus
-                    datos y reportes actuales de forma rápida para tomar mejores decisiones.</p>
-                </div>
-              </div>
-              <div class="flex gap-6 items-start">
-                <div
-                  class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 text-primary">
-                  <span class="material-symbols-outlined">forum</span>
-                </div>
-                <div>
-                  <h4 class="text-lg font-bold mb-2">Atención continua con respuestas automáticas</h4>
-                  <p class="text-on-surface-variant text-sm">Atiende las dudas de tus clientes al instante en WhatsApp o
-                    redes sociales, sin importar la hora o la cantidad de mensajes.</p>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12">
-              <a href="ia-para-negocios.html"
-                class="inline-block bg-primary text-white px-8 py-3.5 rounded-full font-bold hover:shadow-lg transition-all">
-                Conocer más →
-              </a>
-            </div>
-          </div>
-          <div class="relative">
-            <div class="absolute -top-20 -right-20 w-80 h-80 bg-primary/5 rounded-full blur-3xl"></div>
-            <div class="relative rounded-2xl overflow-hidden shadow-2xl rotate-3">
-              <img alt="IA para negocios" class="w-full h-[600px] object-cover" <img src="images/BIG_IA.png"
-                alt="IA PYMES" class="w-full h-full object-cover" />
-
-
-              <div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- CTA Section -->
-    <section class="py-40 bg-surface">
-      <div class="max-w-5xl mx-auto px-8 text-center">
-        <h2 class="text-5xl md:text-7xl font-bold tracking-tight text-on-surface mb-12 font-headline">
-          Haz Realidad Tu Idea
-        </h2>
-        <p class="text-xl text-on-surface-variant mb-16 max-w-2xl mx-auto">
-          Estamos listos para diseñar el futuro de tu marca. Hablemos sobre cómo nuestras soluciones digitales pueden
-          transformar tu negocio.
-        </p>
-        <div class="flex justify-center">
-          <a href="https://wa.me/573508485527" target="_blank"
-            class="inline-block bg-primary text-white text-xl font-bold px-12 py-6 rounded-full shadow-2xl hover:bg-primary-container transition-all hover:scale-105 active:scale-95">
-            Conversemos
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <!-- Footer -->
-  <footer class="w-full border-t border-slate-200/15 bg-slate-50">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-8 py-16 max-w-7xl mx-auto">
-      <div class="col-span-2 md:col-span-1">
-        <div class="flex items-center gap-2 mb-6">
+      </section>
+      <!-- STATEMENT INTERLUDE -->
+      <section class="w-full py-space-xl px-margin-mobile md:px-margin">
+        <div class="max-w-5xl">
           <span
-            class="w-8 h-8 bg-gradient-to-br from-primary to-primary-container rounded-lg flex items-center justify-center text-white text-xs font-bold">ia</span>
-          <span class="text-lg font-bold text-slate-900 font-brand">INTERACTUA</span>
+            class="font-label-sm text-label-sm tracking-widest text-primary uppercase block mb-space-sm font-semibold">Nuestro
+            enfoque</span>
+          <p class="font-headline-md text-headline-md lg:text-headline-lg text-on-surface leading-snug">La tecnología
+            tiene sentido cuando hace más fácil el trabajo, mejora la experiencia de las personas y ayuda a tomar
+            mejores decisiones.</p>
         </div>
-        <p class="text-slate-500 text-sm leading-relaxed mb-6">
-          Redefiniendo el estándar digital a través de la inteligencia y el diseño.
-          Whatsapp +57 350 848 55 27.
-        </p>
+      </section>
+      <!-- EDITORIAL SERVICE LIST (5 REAL SERVICES) -->
+      <section class="w-full px-margin-mobile md:px-margin py-space-xl" id="capacidades">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter mb-space-xl items-end">
+          <div class="lg:col-span-8">
+            <span
+              class="font-label-sm text-label-sm tracking-widest text-primary uppercase block mb-space-xs font-semibold">Lo
+              que hacemos</span>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface">Soluciones para llevar tus ideas más lejos.
+            </h2>
+          </div>
+          <div class="lg:col-span-4">
+            <p class="font-body-md text-body-md text-on-surface-variant">Cinco áreas de trabajo que reúnen tecnología,
+              creatividad y estrategia para ayudar a tu negocio a avanzar.</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-space-md">
+          <article class="service-card group">
+            <div><span class="service-card-number">01 / IA</span>
+              <h3
+                class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-space-md mb-space-sm group-hover:text-primary">
+                Inteligencia Artificial</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Aplicamos IA para simplificar
+                tareas, organizar información y optimizar procesos, llevando nuevas herramientas a las actividades
+                diarias de tu negocio.</p>
+            </div><a class="service-card-link" href="ia-para-negocios.html">Conocer servicio <span
+                class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+          </article>
+          <article class="service-card group">
+            <div><span class="service-card-number">02 / WEB</span>
+              <h3
+                class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-space-md mb-space-sm group-hover:text-primary">
+                Diseño y Desarrollo Web</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Creamos sitios y herramientas
+                web funcionales, atractivos y fáciles de usar, pensados para las necesidades de cada negocio.</p>
+            </div><a class="service-card-link" href="diseno-web.html">Conocer servicio <span
+                class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+          </article>
+          <article class="service-card group">
+            <div><span class="service-card-number">03 / STUDIO</span>
+              <h3
+                class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-space-md mb-space-sm group-hover:text-primary">
+                Studio Creativo</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Creamos identidades visuales,
+                piezas gráficas, animaciones y contenido audiovisual que dan vida a las ideas y ayudan a conectar cada
+                marca con su público.</p>
+            </div><a class="service-card-link" href="studio-creativo.html">Conocer servicio <span
+                class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+          </article>
+          <article class="service-card group">
+            <div><span class="service-card-number">04 / ESTRATEGIA</span>
+              <h3
+                class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-space-md mb-space-sm group-hover:text-primary">
+                Estrategia Comercial</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Analizamos cómo funciona tu
+                negocio, identificamos oportunidades y proponemos acciones para mejorar tus ventas, procesos y
+                resultados.</p>
+            </div><a class="service-card-link" href="estrategia-comercial.html">Conocer servicio <span
+                class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+          </article>
+          <article class="service-card group">
+            <div><span class="service-card-number">05 / PANTALLA VIVA</span>
+              <h3
+                class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-space-md mb-space-sm group-hover:text-primary">
+                Pantalla Viva</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Damos vida a menús, productos
+                y promociones con contenido digital animado que capta la atención y destaca tu negocio en pantalla.</p>
+            </div><a class="service-card-link" href="pantalla-viva.html">Conocer servicio <span
+                class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+          </article>
+        </div>
+      </section>
+      <!-- SOLUCIONES Y MARCO DE EJECUCIÓN (METODOLOGÍA EN ACCIÓN) -->
+      <section class="w-full bg-surface-container-low px-margin-mobile md:px-margin py-space-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start mb-space-lg">
+          <div class="lg:col-span-6">
+            <span
+              class="font-label-sm text-label-sm tracking-widest text-primary uppercase block mb-space-xs font-semibold">
+              Proceso &amp; Soluciones
+            </span>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight">De la necesidad a la solución
+            </h2>
+          </div>
+          <div class="lg:col-span-6 flex items-end">
+            <p class="font-body-lg text-body-lg text-on-surface-variant">Nos tomamos el tiempo para entender lo que
+              necesitas, encontrar la mejor manera de hacerlo realidad y acompañarte en cada etapa del proceso.</p>
+          </div>
+        </div>
+        <!-- 3 Phases Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter pt-space-md">
+
+          <!-- Fase 01 -->
+          <div class="bg-surface p-space-lg rounded-xl flex flex-col justify-between">
+            <div>
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold block mb-space-xs">
+                Fase 01 • Te escuchamos
+              </span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-space-sm">Entender y definir
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Conocemos tu negocio,
+                escuchamos tus necesidades y analizamos qué podemos mejorar, simplificar o hacer de otra manera.</p>
+            </div>
+            <div class="mt-space-lg pt-space-sm flex items-center justify-between">
+              <span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Entregable</span>
+              <span class="font-label-sm text-label-sm text-on-surface font-semibold">Hoja de Ruta Clara</span>
+            </div>
+          </div>
+
+          <!-- Fase 02 -->
+          <div class="bg-surface p-space-lg rounded-xl flex flex-col justify-between">
+            <div>
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold block mb-space-xs">
+                Fase 02 • Creamos la solución
+              </span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-space-sm">Diseñar y
+                construir</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Diseñamos la solución,
+                definimos cómo funcionará y preparamos las herramientas y recursos necesarios para hacerla realidad.</p>
+            </div>
+            <div class="mt-space-lg pt-space-sm flex items-center justify-between">
+              <span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Entregable</span>
+              <span class="font-label-sm text-label-sm text-on-surface font-semibold">Versión de revisión</span>
+            </div>
+          </div>
+          <!-- Fase 03 -->
+          <div class="bg-surface p-space-lg rounded-xl flex flex-col justify-between">
+            <div>
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold block mb-space-xs">
+                Fase 03 • Lo ponemos en marcha
+              </span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-space-sm">Implementar y
+                acompañar</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Ponemos la solución en
+                funcionamiento, verificamos que todo esté listo y te acompañamos para que puedas aprovecharla desde el
+                primer día.</p>
+            </div>
+            <div class="mt-space-lg pt-space-sm flex items-center justify-between">
+              <span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Entregable</span>
+              <span class="font-label-sm text-label-sm text-on-surface font-semibold">Solución lista para usar</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- EDITORIAL VISUAL DIALOGUE: DRONES & CREATIVIDAD -->
+      <section class="w-full px-margin-mobile md:px-margin py-space-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+          <div class="lg:col-span-7 overflow-hidden rounded-xl bg-surface-container">
+            <img alt="Composición visual para proyectos creativos de INTERACTUA" class="w-full h-[380px] object-cover"
+              loading="lazy" src="images/Motions.jpg" />
+          </div>
+          <div class="lg:col-span-5 flex flex-col justify-center">
+            <span
+              class="font-label-sm text-label-sm tracking-widest text-primary uppercase block mb-space-xs font-semibold">Studio
+              Creativo</span>
+            <h3 class="font-headline-md text-headline-md text-on-surface font-semibold mb-space-sm">Una idea también
+              necesita una buena forma de contarse.</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">Diseño, animación y
+              producción de contenido para comunicar cada idea con intención, coherencia y una identidad visual
+              reconocible.</p>
+            <a class="inline-flex items-center gap-space-xs font-label-md text-label-md uppercase tracking-wider text-primary hover:text-on-surface"
+              href="studio-creativo.html">Explorar Studio Creativo <span
+                class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+          </div>
+        </div>
+      </section>
+      <!-- PROPUESTA DE VALOR: POR QUÉ INTERACTUA -->
+      <section class="w-full px-margin-mobile md:px-margin py-space-xl" id="filosofia">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+          <!-- Columna Izquierda: Título Grande Editorial -->
+          <div class="lg:col-span-5">
+            <span
+              class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold block mb-space-xs">
+              Nuestra Postura
+            </span>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight">Tecnología con criterio. Diseño
+              con propósito.</h2>
+            <div class="mt-space-lg p-space-md bg-surface rounded-xl hidden lg:block">
+              <div class="font-label-md text-label-md uppercase font-semibold text-on-surface mb-space-xs">Principio de
+                Claridad</div>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">Elegimos herramientas por su utilidad, no por
+                estar de moda.</p>
+            </div>
+          </div>
+          <!-- Columna Derecha: Los 3 Pilares -->
+          <div class="lg:col-span-7 flex flex-col gap-space-md">
+            <div class="p-space-lg bg-surface rounded-xl">
+              <div class="flex items-center gap-space-sm mb-space-xs">
+                <span class="material-symbols-outlined text-primary text-[24px]">terminal</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Tecnología útil</h3>
+              </div>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Seleccionamos herramientas y
+                desarrollos acordes con el problema, los recursos y la capacidad de cada negocio.</p>
+            </div>
+            <div class="p-space-lg bg-surface rounded-xl">
+              <div class="flex items-center gap-space-sm mb-space-xs">
+                <span class="material-symbols-outlined text-primary text-[24px]">view_in_ar</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Diseño funcional</h3>
+              </div>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Priorizamos la comprensión,
+                la navegación y la coherencia visual para que la experiencia sea tan clara como atractiva.</p>
+            </div>
+            <div class="p-space-lg bg-surface rounded-xl">
+              <div class="flex items-center gap-space-sm mb-space-xs">
+                <span class="material-symbols-outlined text-primary text-[24px]">diversity_3</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Trabajo cercano</h3>
+              </div>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Trabajas directamente con
+                quienes piensan y desarrollan la solución, con comunicación clara durante el proceso.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- CIERRE / CTA HUMANO Y MINIMALISTA -->
+      <section class="w-full px-margin-mobile md:px-margin py-space-xl" id="contacto">
+        <div class="bg-surface-container p-space-lg md:p-space-xl rounded-xl">
+          <div class="max-w-3xl">
+            <span
+              class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold block mb-space-xs">
+              Próximo Paso
+            </span>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight mb-space-sm">Hablemos de lo que
+              tu negocio necesita.</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant mb-space-lg leading-relaxed">Cuéntanos qué
+              quieres mejorar o poner en marcha. Revisamos tu necesidad y conversamos sobre una solución viable para tu
+              negocio.</p>
+            <div class="flex flex-wrap items-center gap-space-md">
+              <a class="inline-flex items-center justify-center bg-primary text-on-primary px-space-md py-space-sm rounded-lg font-label-md text-label-md tracking-wider uppercase hover:bg-primary-container transition-colors duration-150"
+                href="https://wa.me/573132166717" rel="noopener noreferrer" target="_blank">
+                <span class="material-symbols-outlined text-[20px] mr-space-xs">chat</span>
+                Conversemos por WhatsApp
+              </a>
+              <a class="inline-flex items-center justify-center bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded-lg font-label-md text-label-md tracking-wider uppercase hover:bg-surface-variant transition-colors duration-150"
+                href="mailto:hola@interactua360.com">Escribir por correo</a>
+            </div>
+            <div class="mt-space-lg pt-space-md flex flex-wrap items-center gap-space-md text-on-surface-variant">
+              <span class="font-label-sm text-label-sm uppercase tracking-wider">WhatsApp Directo: +57 313 216
+                6717</span>
+              <span class="hidden sm:inline">•</span>
+              <span class="font-label-sm text-label-sm uppercase tracking-wider"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="w-full bg-surface-container-low mt-space-xl pt-space-xl pb-space-lg">
+    <div class="w-full px-margin-mobile md:px-margin">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-space-lg">
+        <div class="md:col-span-7 flex flex-col justify-between">
+          <div class="max-w-2xl"><span
+              class="font-label-sm text-label-sm tracking-widest text-primary uppercase block mb-space-sm">Manifiesto
+              &amp; Dirección</span>
+            <p class="font-headline-sm text-headline-sm text-on-surface leading-tight font-medium">Redefiniendo el
+              estándar digital a través de la inteligencia y el diseño estratégico.</p>
+          </div>
+          <div class="mt-space-lg"><span
+              class="font-label-sm text-label-sm tracking-wider text-on-surface-variant uppercase block mb-space-xs">Línea
+              Directa / WhatsApp</span><a
+              class="font-body-lg text-body-lg text-on-surface hover:text-primary transition-colors font-medium"
+              href="https://wa.me/573132166717" rel="noopener noreferrer" target="_blank">+57 313 216 6717</a></div>
+        </div>
+        <div class="md:col-span-3"><span
+            class="font-label-sm text-label-sm tracking-widest text-on-surface-variant uppercase block mb-space-md">Servicios</span>
+          <ul class="flex flex-col gap-space-xs">
+            <li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><a
+                href="ia-para-negocios.html">Inteligencia Artificial</a></li>
+            <li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><a
+                href="diseno-web.html">Diseño y Desarrollo Web</a></li>
+            <li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><a
+                href="studio-creativo.html">Studio Creativo</a></li>
+            <li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><a
+                href="estrategia-comercial.html">Estrategia Comercial</a></li>
+            <li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><a
+                href="pantalla-viva.html">Pantalla Viva</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-2"><span
+            class="font-label-sm text-label-sm tracking-widest text-on-surface-variant uppercase block mb-space-md">Exploración</span>
+          <ul class="flex flex-col gap-space-xs">
+            <li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><a
+                data-path="soluciones-proyectos" href="studio-creativo.html">Casos de Éxito</a></li>
+            <li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><a
+                data-path="filosofia" href="#filosofia">Nuestra Filosofía</a></li>
+            <li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><a
+                data-path="contacto" href="#contacto">Canales de Consulta</a></li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4 class="text-slate-900 font-bold text-sm uppercase tracking-widest mb-6">Servicios</h4>
-        <ul class="space-y-4">
-          <li><a class="text-slate-500 text-sm hover:text-primary transition-colors" href="ia-para-negocios.html">IA
-              para Negocios</a></li>
-          <li><a class="text-slate-500 text-sm hover:text-primary transition-colors" href="tomas-de-altura.html">Tomas
-              de Altura</a></li>
-          <li><a class="text-slate-500 text-sm hover:text-primary transition-colors" href="diseno-web.html">Diseño
-              Web</a></li>
-          <li><a class="text-slate-500 text-sm hover:text-primary transition-colors"
-              href="estrategia-comercial.html">Estrategia Comercial</a></li>
-          <li><a class="text-slate-500 text-sm hover:text-primary transition-colors" href="studio-creativo.html">Studio
-              Creativo</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="text-slate-900 font-bold text-sm uppercase tracking-widest mb-6">Compañía</h4>
-        <ul class="space-y-4">
-          <li><a class="text-slate-500 text-sm hover:text-primary transition-colors" href="#">Portafolio</a></li>
-          <li><a class="text-slate-500 text-sm hover:text-primary transition-colors" href="#">Política de Privacidad</a>
-          </li>
-          <li><a class="text-slate-500 text-sm hover:text-primary transition-colors" href="#">Contacto</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="text-slate-900 font-bold text-sm uppercase tracking-widest mb-6">Legal</h4>
-        <p class="text-slate-500 text-xs leading-relaxed">
-          © 2025 INTERACTUA. Todos los derechos reservados.
-        </p>
-        <p class="text-slate-400 text-xs mt-4 italic">
-          Transformando el mundo digital un píxel a la vez.
-        </p>
+      <div class="pt-space-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm">
+        <div class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">© 2025 INTERACTUA
+          (interactua360.com). Todos los derechos reservados.</div>
+        <div class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase"></div>
       </div>
     </div>
   </footer>
-  <script>
-    document.getElementById('menu-toggle').addEventListener('click', function () {
-      document.getElementById('mobile-menu').classList.toggle('open');
-    });
-  </script>
+  <script>document.getElementById('menu-toggle-home').addEventListener('click', function () { document.getElementById('mobile-menu-home').classList.toggle('hidden'); });</script>
 </body>
 
 </html>

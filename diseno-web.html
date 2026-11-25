@@ -3587,29 +3587,40 @@
       width: auto;
       height: auto;
     }
+
+    .header-logo {
+      height: 2rem;
+      width: auto;
+      max-width: none;
+      object-fit: contain;
+      display: block;
+    }
+
+    @media (min-width: 640px) {
+      .header-logo {
+        height: 2.5rem;
+      }
+    }
   </style>
 </head>
 
 <body class="bg-surface text-on-surface">
   <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(19,28,39,0.04)]">
     <div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
-      <a href="index.html" class="text-xl font-bold tracking-tighter text-slate-900 font-brand flex items-center gap-2">
-        <span
-          class="w-8 h-8 bg-gradient-to-br from-primary to-primary-container rounded-lg flex items-center justify-center text-white text-xs font-bold">ia</span>
-        INTERACTUA
+      <a href="index.html" aria-label="INTERACTUA - Inicio" class="flex items-center shrink-0">
+        <img src="images/LC1 (2).png" alt="INTERACTUA" width="848" height="185" class="header-logo" />
       </a>
       <div class="hidden lg:flex items-center space-x-5 text-sm font-medium">
         <a class="text-slate-600 hover:text-blue-600 transition-colors" href="index.html">Inicio</a>
         <a class="text-slate-600 hover:text-blue-600 transition-colors" href="ia-para-negocios.html">IA para
           Negocios</a>
-        <a class="text-slate-600 hover:text-blue-600 transition-colors" href="tomas-de-altura.html">Tomas de Altura</a>
         <a class="text-blue-600 font-bold border-b-2 border-blue-600 pb-0.5" href="diseno-web.html">Diseño Web</a>
         <a class="text-slate-600 hover:text-blue-600 transition-colors" href="estrategia-comercial.html">Estrategia
           Comercial</a>
         <a class="text-slate-600 hover:text-blue-600 transition-colors" href="studio-creativo.html">Studio Creativo</a>
       </div>
       <div class="flex items-center gap-3">
-        <a href="https://wa.me/573508485527" target="_blank"
+        <a href="https://wa.me/573132166717" target="_blank"
           class="bg-gradient-to-br from-primary to-primary-container text-white px-5 py-2.5 rounded-full text-sm font-semibold hidden sm:block">Conversemos</a>
         <button id="menu-toggle" class="lg:hidden p-2 flex flex-col gap-1.5">
           <span class="w-6 h-0.5 bg-slate-700 block"></span><span class="w-6 h-0.5 bg-slate-700 block"></span><span
@@ -3620,7 +3631,6 @@
     <div id="mobile-menu" class="lg:hidden bg-white border-t border-slate-100 px-6 py-4 space-y-3">
       <a class="block text-sm py-2 text-slate-600" href="index.html">Inicio</a>
       <a class="block text-sm py-2 text-slate-600" href="ia-para-negocios.html">IA para Negocios</a>
-      <a class="block text-sm py-2 text-slate-600" href="tomas-de-altura.html">Tomas de Altura</a>
       <a class="block text-sm py-2 font-bold text-blue-600" href="diseno-web.html">Diseño Web</a>
       <a class="block text-sm py-2 text-slate-600" href="estrategia-comercial.html">Estrategia Comercial</a>
       <a class="block text-sm py-2 text-slate-600" href="studio-creativo.html">Studio Creativo</a>
@@ -3644,9 +3654,9 @@
           <h1 class="text-6xl md:text-8xl font-black tracking-tighter text-on-surface leading-[0.9] font-brand">
             Páginas Web <br /><span class="text-primary">Prácticas y Útiles</span>
           </h1>
-          <p class="text-on-surface-variant max-w-xl leading-relaxed text-lg">No necesitas plataformas difíciles de
-            administrar ni contratar personal técnico. Nos encargamos de construir y mantener tu sitio web actualizado
-            para que tú te dediques a lo que mejor sabes hacer: atender a tus clientes.</p>
+          <p class="text-on-surface-variant max-w-xl leading-relaxed text-lg">Creamos páginas web profesionales, prácticas y fáciles de administrar, diseñadas para mostrar tus productos y servicios, fortalecer tu presencia digital y facilitar el contacto con tus clientes.
+
+Nos encargamos del desarrollo y te acompañamos para que tu sitio se mantenga actualizado y siga siendo una herramienta útil para tu negocio.</p>
           <div class="flex flex-wrap gap-4 pt-4">
             <button
               class="px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-white rounded-xl font-bold text-lg shadow-xl shadow-primary/20 hover:scale-[1.02] transition-transform">Ver
@@ -3663,9 +3673,8 @@
           </div>
           <div
             class="absolute -bottom-10 -left-10 glass-card p-8 rounded-2xl shadow-xl max-w-xs border border-white/50">
-            <p class="text-primary font-bold text-2xl tracking-tighter mb-2">99.9%</p>
-            <p class="text-on-surface-variant text-sm font-medium">Precisión en la ejecución de interfaces de alto
-              rendimiento.</p>
+            <p class="text-primary font-bold text-2xl tracking-tighter mb-2">A tu medida</p>
+            <p class="text-on-surface-variant text-sm font-medium">Cada proyecto responde a las necesidades reales de tu negocio.</p>
           </div>
         </div>
       </div>
@@ -3675,54 +3684,44 @@
         <div class="mb-20">
           <h2 class="text-4xl md:text-5xl font-black tracking-tight mb-6">Una Vitrina Abierta 24/7 para tus Clientes
           </h2>
-          <p class="text-on-surface-variant text-lg">Construimos la vitrina digital de tu empresa para que funcione las
-            24 horas del día. Diseños sencillos, rápidos y fáciles de navegar desde cualquier celular, pensados para
-            mostrar lo que vendes y llevar al cliente directo a tu WhatsApp.</p>
+          <p class="text-on-surface-variant text-lg">Tu negocio siempre disponible, incluso cuando no estás atendiendo. Creamos sitios web rápidos, intuitivos y adaptados a celulares, donde tus clientes pueden conocer tus productos y servicios, consultar información y contactarte directamente por WhatsApp.</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div
             class="group bg-surface-container-lowest p-8 rounded-3xl transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/5">
             <div
               class="w-12 h-12 flex items-center justify-center rounded-2xl bg-primary/5 text-primary mb-8 group-hover:bg-primary group-hover:text-white transition-colors">
-              <span class="material-symbols-outlined">grid_view</span>
+              <span class="material-symbols-outlined">settings</span>
             </div>
-            <h3 class="text-xl font-bold mb-4 tracking-tight">Experiencia Clara para tu Cliente</h3>
-            <p class="text-on-surface-variant text-sm leading-relaxed">Creamos páginas web fluidas y bien organizadas.
-              El visitante entiende de inmediato qué vendes, cómo le ayuda tu producto y dónde contactarte sin perder
-              tiempo.</p>
+            <h3 class="text-xl font-bold mb-4 tracking-tight">Fácil de administrar</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">No necesitas saber de tecnología para mantener tu página al día. Te entregamos un sitio sencillo de manejar y, si lo necesitas, también podemos encargarnos de actualizarlo.</p>
           </div>
           <div
             class="group bg-surface-container-lowest p-8 rounded-3xl transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/5">
             <div
               class="w-12 h-12 flex items-center justify-center rounded-2xl bg-primary/5 text-primary mb-8 group-hover:bg-primary group-hover:text-white transition-colors">
-              <span class="material-symbols-outlined">shopping_bag</span>
+              <span class="material-symbols-outlined">storefront</span>
             </div>
-            <h3 class="text-xl font-bold mb-4 tracking-tight">De la Consulta a la Venta en Un Clic</h3>
-            <p class="text-on-surface-variant text-sm leading-relaxed">Una vitrina clara y rápida donde tus clientes ven
-              tu catálogo completo, consultan precios e información, y hacen sus pedidos de manera sencilla sin que
-              tengas que pagar comisiones ni administrar sistemas complejos.</p>
+            <h3 class="text-xl font-bold mb-4 tracking-tight">Una vitrina abierta 24/7</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Tus clientes pueden conocer tu negocio, explorar tus productos y consultar tus servicios a cualquier hora, incluso cuando no estás atendiendo.</p>
           </div>
           <div
             class="group bg-surface-container-lowest p-8 rounded-3xl transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/5">
             <div
               class="w-12 h-12 flex items-center justify-center rounded-2xl bg-primary/5 text-primary mb-8 group-hover:bg-primary group-hover:text-white transition-colors">
-              <span class="material-symbols-outlined">smartphone</span>
+              <span class="material-symbols-outlined">chat</span>
             </div>
-            <h3 class="text-xl font-bold mb-4 tracking-tight">Tu Negocio en la Palma de la Mano</h3>
-            <p class="text-on-surface-variant text-sm leading-relaxed">La mayoría de tus clientes te van a buscar desde
-              su celular. Nos aseguramos de que tu sitio cargue en segundos, las fotos se vean perfectas y el contacto
-              sea inmediato.</p>
+            <h3 class="text-xl font-bold mb-4 tracking-tight">Contacto directo con tus clientes</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Facilitamos que las personas interesadas te escriban por WhatsApp, consulten lo que ofreces y hagan sus pedidos directamente contigo.</p>
           </div>
           <div
             class="group bg-surface-container-lowest p-8 rounded-3xl transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/5">
             <div
               class="w-12 h-12 flex items-center justify-center rounded-2xl bg-primary/5 text-primary mb-8 group-hover:bg-primary group-hover:text-white transition-colors">
-              <span class="material-symbols-outlined">bolt</span>
+              <span class="material-symbols-outlined">devices</span>
             </div>
-            <h3 class="text-xl font-bold mb-4 tracking-tight">Carga Rápida y Fluida</h3>
-            <p class="text-on-surface-variant text-sm leading-relaxed">Tu página abre al instante en cualquier teléfono
-              o computador, garantizando que el cliente no pierda tiempo esperando y pueda ver tus productos de
-              inmediato.</p>
+            <h3 class="text-xl font-bold mb-4 tracking-tight">Diseñada para cualquier pantalla</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Tu página se adapta a celulares, tabletas y computadores para que tus clientes puedan navegar cómodamente desde cualquier dispositivo.</p>
           </div>
         </div>
       </div>
@@ -3742,23 +3741,21 @@
           <div class="absolute -top-10 -right-10 w-48 h-48 bg-tertiary-fixed/30 blur-[80px] rounded-full"></div>
         </div>
         <div class="flex-1 order-1 lg:order-2 space-y-8">
-          <label class="text-primary font-bold text-xs uppercase tracking-[0.2em]">Sinergia Cognitiva</label>
+          <label class="text-primary font-bold text-xs uppercase tracking-[0.2em]">Diseño inteligente</label>
           <h2 class="text-4xl md:text-6xl font-black tracking-tighter leading-tight font-brand">IA Aplicada al
             <br />Diseño Web
           </h2>
-          <p class="text-on-surface-variant text-lg leading-relaxed">Integramos IA en nuestros procesos de diseño y
-            producción visual para resolver tareas complejas en minutos. Tú te beneficias de un trabajo rápido,
-            profesional y adaptado a tus necesidades, sin pagar de más ni enredarte con programas difíciles.</p>
+          <p class="text-on-surface-variant text-lg leading-relaxed">Utilizamos inteligencia artificial como apoyo en nuestros procesos de diseño y producción visual. Esto nos permite explorar ideas, agilizar tareas y crear páginas web adaptadas a las necesidades de cada negocio. Así conseguimos mejores resultados, aprovechando el tiempo y los recursos.</p>
           <ul class="space-y-4 pt-4">
             <li class="flex items-center gap-4 text-on-surface font-semibold"><span
                 class="material-symbols-outlined text-primary"
-                style="font-variation-settings:'FILL' 1;">check_circle</span>Pruebas de diseño reales</li>
+                style="font-variation-settings:'FILL' 1;">check_circle</span> Propuestas visuales adaptadas a tu negocio</li>
             <li class="flex items-center gap-4 text-on-surface font-semibold"><span
                 class="material-symbols-outlined text-primary"
-                style="font-variation-settings:'FILL' 1;">check_circle</span>Contenido claro y ordenado</li>
+                style="font-variation-settings:'FILL' 1;">check_circle</span>Contenido claro y bien organizado</li>
             <li class="flex items-center gap-4 text-on-surface font-semibold"><span
                 class="material-symbols-outlined text-primary"
-                style="font-variation-settings:'FILL' 1;">check_circle</span>Fácil navegación en celulares</li>
+                style="font-variation-settings:'FILL' 1;">check_circle</span>Diseños pensados para celulares</li>
           </ul>
         </div>
       </div>
@@ -3767,10 +3764,8 @@
     <!-- Sección Carrusel de Clientes / Marcas -->
     <section class="py-10 px-4 bg-surface-container-lowest border-y border-outline-variant/10 overflow-hidden relative">
       <div class="max-w-7xl mx-auto mb-5 text-center">
-        <label class="text-primary font-bold text-xs uppercase tracking-[0.25em] block mb-1">Confianza &
-          Resultados</label>
-        <h3 class="text-xl md:text-2xl font-black tracking-tight font-brand text-on-surface">Empresas y Marcas que
-          impulsan su éxito con nosotros</h3>
+        <label class="text-primary font-bold text-xs uppercase tracking-[0.25em] block mb-1">La confianza se construye</label>
+        <h3 class="text-xl md:text-2xl font-black tracking-tight font-brand text-on-surface">Negocios que ya confían en INTERACTUA</h3>
       </div>
 
       <!-- Contenedor Marquee con gradientes de desvanecimiento lateral -->
@@ -3868,10 +3863,9 @@
     <section class="py-40 px-8 relative overflow-hidden">
       <div class="absolute inset-0 bg-primary/5 -z-10"></div>
       <div class="max-w-4xl mx-auto text-center space-y-12">
-        <h2 class="text-5xl md:text-7xl font-black tracking-tighter leading-[1] font-brand">Transforma tu <br /><span
+        <h2 class="text-5xl md:text-7xl font-black tracking-tighter leading-[1] font-brand">Dale vida a tu<br /><span
             class="text-primary">Presencia Digital</span></h2>
-        <p class="text-on-surface-variant text-xl max-w-2xl mx-auto">¿Estás listo para redefinir cómo el mundo percibe
-          tu marca? Iniciemos hoy la construcción de tu ecosistema web.</p>
+        <p class="text-on-surface-variant text-xl max-w-2xl mx-auto">Tu negocio tiene mucho que mostrar. Nosotros te ayudamos a llevarlo a internet con una página web pensada para tus clientes y tus necesidades. ¿Hablamos de tu proyecto?</p>
         <div class="flex flex-col sm:flex-row justify-center gap-6 pt-4">
           <button
             class="px-10 py-5 bg-gradient-to-br from-primary to-primary-container text-white rounded-2xl font-bold text-xl shadow-2xl shadow-primary/30 hover:scale-105 active:scale-95 transition-all">Empezar
@@ -3891,8 +3885,6 @@
       <div class="flex flex-wrap justify-center gap-8">
         <a class="font-sans text-xs uppercase tracking-widest text-slate-500 hover:text-blue-600 transition-colors"
           href="ia-para-negocios.html">IA para Negocios</a>
-        <a class="font-sans text-xs uppercase tracking-widest text-slate-500 hover:text-blue-600 transition-colors"
-          href="tomas-de-altura.html">Tomas de Altura</a>
         <a class="font-sans text-xs uppercase tracking-widest text-slate-500 hover:text-blue-600 transition-colors"
           href="diseno-web.html">Diseño Web</a>
         <a class="font-sans text-xs uppercase tracking-widest text-slate-500 hover:text-blue-600 transition-colors"

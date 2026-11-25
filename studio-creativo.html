@@ -3555,6 +3555,19 @@
       syntax: "*";
       inherits: false
     }
+    .header-logo {
+      height: 2rem;
+      width: auto;
+      max-width: none;
+      object-fit: contain;
+      display: block;
+    }
+
+    @media (min-width: 640px) {
+      .header-logo {
+        height: 2.5rem;
+      }
+    }
   </style>
 </head>
 
@@ -3562,16 +3575,13 @@
   <nav
     class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_4px_30px_rgba(19,28,39,0.02)] border-b border-surface-container-highest/30">
     <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
-      <a href="index.html" class="flex items-center gap-2">
-        <span
-          class="w-8 h-8 bg-gradient-to-br from-primary to-primary-container rounded-lg flex items-center justify-center text-white text-xs font-bold">ia</span>
-        <span class="text-2xl font-bold tracking-tighter text-slate-900">INTERACTUA</span>
+      <a href="index.html" aria-label="INTERACTUA - Inicio" class="flex items-center shrink-0">
+        <img src="images/LC1 (2).png" alt="INTERACTUA" width="848" height="185" class="header-logo" />
       </a>
       <div class="hidden lg:flex items-center space-x-6 text-sm font-medium">
         <a class="text-slate-600 hover:text-blue-600 transition-colors" href="index.html">Inicio</a>
         <a class="text-slate-600 hover:text-blue-600 transition-colors" href="ia-para-negocios.html">IA para
           Negocios</a>
-        <a class="text-slate-600 hover:text-blue-600 transition-colors" href="tomas-de-altura.html">Tomas de Altura</a>
         <a class="text-slate-600 hover:text-blue-600 transition-colors" href="diseno-web.html">Diseño Web</a>
         <a class="text-slate-600 hover:text-blue-600 transition-colors" href="estrategia-comercial.html">Estrategia
           Comercial</a>
@@ -3579,7 +3589,7 @@
           Creativo</a>
       </div>
       <div class="flex items-center gap-3">
-        <a href="https://wa.me/573508485527" target="_blank"
+        <a href="https://wa.me/573132166717" target="_blank"
           class="bg-primary hover:bg-primary-container text-white px-5 py-2.5 rounded-full font-semibold transition-all duration-300 active:scale-95 shadow-md hidden sm:block">Hablemos</a>
         <button id="menu-toggle" class="lg:hidden p-2 flex flex-col gap-1.5">
           <span class="w-6 h-0.5 bg-slate-700 block"></span><span class="w-6 h-0.5 bg-slate-700 block"></span><span
@@ -3590,7 +3600,6 @@
     <div id="mobile-menu" class="lg:hidden bg-white border-t border-slate-100 px-6 py-4 space-y-3">
       <a class="block text-sm py-2 text-slate-600" href="index.html">Inicio</a>
       <a class="block text-sm py-2 text-slate-600" href="ia-para-negocios.html">IA para Negocios</a>
-      <a class="block text-sm py-2 text-slate-600" href="tomas-de-altura.html">Tomas de Altura</a>
       <a class="block text-sm py-2 text-slate-600" href="diseno-web.html">Diseño Web</a>
       <a class="block text-sm py-2 text-slate-600" href="estrategia-comercial.html">Estrategia Comercial</a>
       <a class="block text-sm py-2 font-bold text-blue-600" href="studio-creativo.html">Studio Creativo</a>
@@ -3767,8 +3776,6 @@
       <div class="flex flex-wrap gap-6">
         <a class="text-slate-500 hover:text-blue-600 text-sm transition-colors" href="ia-para-negocios.html">IA para
           Negocios</a>
-        <a class="text-slate-500 hover:text-blue-600 text-sm transition-colors" href="tomas-de-altura.html">Tomas de
-          Altura</a>
         <a class="text-slate-500 hover:text-blue-600 text-sm transition-colors" href="diseno-web.html">Diseño Web</a>
         <a class="text-slate-500 hover:text-blue-600 text-sm transition-colors"
           href="estrategia-comercial.html">Estrategia Comercial</a>
