@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Tu negocio puede tener su propia página web con catálogo y contacto directo por WhatsApp. Plan mensual de INTERACTUA desde $39.900.">
+  <meta name="theme-color" content="#2563eb">
+  <title>Tu página web desde $39.900 al mes | INTERACTUA</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --ink: #172033;
+      --muted: #64748b;
+      --surface: #ffffff;
+      --soft: #f5f7fb;
+      --line: #e5eaf2;
+      --accent: #eaf1ff;
+      --radius: 22px;
+      --shadow: 0 18px 55px rgba(23, 32, 51, .08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--surface);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, .88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(229, 234, 242, .8);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 850;
+      letter-spacing: -.04em;
+      font-size: 20px;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      color: white;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), #6795ff);
+      font-size: 13px;
+      letter-spacing: -.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      color: #526078;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      padding: 0 23px;
+      border: 0;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--primary), #4f83f5);
+      color: white;
+      font-weight: 750;
+      font-size: 14px;
+      box-shadow: 0 9px 24px rgba(37, 99, 235, .2);
+      transition: transform .2s, box-shadow .2s, background .2s;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 13px 28px rgba(37, 99, 235, .25);
+    }
+
+    .button.secondary {
+      color: var(--primary);
+      background: white;
+      border: 1px solid #cbd8f4;
+      box-shadow: none;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 112px 0 104px;
+      background: radial-gradient(ellipse at 83% 20%, rgba(37, 99, 235, .11), transparent 34%),
+        radial-gradient(ellipse at 8% 90%, rgba(99, 102, 241, .08), transparent 32%), #fff;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr .92fr;
+      align-items: center;
+      gap: 72px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--primary-dark);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--primary);
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 24px 0 22px;
+      font-size: clamp(44px, 6vw, 76px);
+      line-height: .99;
+      letter-spacing: -.065em;
+      font-weight: 850;
+    }
+
+    h1 span,
+    .accent-text {
+      color: var(--primary);
+    }
+
+    .hero-copy {
+      max-width: 590px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 32px;
+    }
+
+    .hero-note {
+      margin: 18px 0 0;
+      color: #8490a3;
+      font-size: 12px;
+    }
+
+    .preview-wrap {
+      position: relative;
+      padding: 18px;
+      border: 1px solid rgba(255, 255, 255, .9);
+      border-radius: 30px;
+      background: rgba(255, 255, 255, .7);
+      box-shadow: var(--shadow);
+    }
+
+    .preview {
+      min-height: 410px;
+      padding: 25px;
+      overflow: hidden;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #f8faff, #e9f0ff);
+      border: 1px solid #e1e9fa;
+    }
+
+    .browser-dots {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 26px;
+    }
+
+    .browser-dots i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #c5d0e2;
+    }
+
+    .mock-brand {
+      font-size: 13px;
+      font-weight: 850;
+      color: #34415a;
+    }
+
+    .mock-title {
+      max-width: 270px;
+      margin: 42px 0 12px;
+      font-size: 34px;
+      line-height: 1.05;
+      font-weight: 850;
+      letter-spacing: -.05em;
+    }
+
+    .mock-copy {
+      max-width: 255px;
+      color: #75829a;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .mock-button {
+      display: inline-block;
+      margin-top: 17px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: var(--primary);
+      color: white;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .mock-cards {
+      display: flex;
+      gap: 10px;
+      margin-top: 35px;
+    }
+
+    .mock-card {
+      height: 78px;
+      flex: 1;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, .85);
+      border: 1px solid #e4eaf5;
+    }
+
+    .floating-note {
+      position: absolute;
+      right: -18px;
+      bottom: 38px;
+      max-width: 205px;
+      padding: 17px 19px;
+      border-radius: 15px;
+      background: white;
+      box-shadow: 0 14px 35px rgba(23, 32, 51, .12);
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .floating-note strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--primary);
+      font-size: 18px;
+    }
+
+    section {
+      padding: 94px 0;
+    }
+
+    .section-soft {
+      background: var(--soft);
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin: 0 auto 48px;
+      text-align: center;
+    }
+
+    .section-heading h2 {
+      margin: 15px 0 14px;
+      font-size: clamp(32px, 4vw, 48px);
+      line-height: 1.08;
+      letter-spacing: -.05em;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .feature {
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .feature:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+    }
+
+    .feature-icon {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      margin-bottom: 22px;
+      border-radius: 14px;
+      background: var(--accent);
+      color: var(--primary);
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .feature h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      letter-spacing: -.025em;
+    }
+
+    .feature p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+      counter-reset: step;
+    }
+
+    .step {
+      position: relative;
+      padding: 8px 8px 8px 0;
+    }
+
+    .step-number {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      margin-bottom: 20px;
+      border-radius: 14px;
+      color: var(--primary);
+      background: var(--accent);
+      font-weight: 850;
+    }
+
+    .step h3 {
+      margin-bottom: 9px;
+      font-size: 19px;
+    }
+
+    .step p {
+      max-width: 310px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .offer {
+      display: grid;
+      grid-template-columns: 1fr .8fr;
+      align-items: center;
+      gap: 55px;
+      padding: 48px;
+      border: 1px solid #d7e2f8;
+      border-radius: 28px;
+      background: linear-gradient(125deg, #f7faff, #fff 70%);
+    }
+
+    .offer h2 {
+      margin: 15px 0;
+      font-size: clamp(30px, 4vw, 46px);
+      line-height: 1.08;
+      letter-spacing: -.05em;
+    }
+
+    .offer-copy {
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .included {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 18px;
+      margin-top: 25px;
+    }
+
+    .included span {
+      display: flex;
+      gap: 9px;
+      align-items: flex-start;
+      color: #43516a;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .check {
+      color: var(--primary);
+      font-weight: 900;
+    }
+
+    .price-card {
+      padding: 32px;
+      border-radius: 22px;
+      background: white;
+      border: 1px solid var(--line);
+      box-shadow: 0 15px 45px rgba(23, 32, 51, .07);
+      text-align: center;
+    }
+
+    .price-label {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .price {
+      margin: 10px 0 0;
+      color: var(--ink);
+      font-size: clamp(42px, 5vw, 58px);
+      font-weight: 850;
+      letter-spacing: -.06em;
+    }
+
+    .price-period {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .setup {
+      margin: 22px 0;
+      padding: 15px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      color: #526078;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .price-card .button {
+      width: 100%;
+    }
+
+    .fine-print {
+      margin: 15px 0 0;
+      color: #8792a5;
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    .closing {
+      padding: 95px 0;
+      text-align: center;
+      background: #f7f9fd;
+    }
+
+    .closing h2 {
+      max-width: 780px;
+      margin: 0 auto 18px;
+      font-size: clamp(36px, 5vw, 60px);
+      line-height: 1.04;
+      letter-spacing: -.06em;
+    }
+
+    .closing p {
+      max-width: 620px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    footer {
+      padding: 30px 0;
+      border-top: 1px solid var(--line);
+      color: #7a879b;
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .mobile-cta {
+      display: none;
+    }
+
+    @media (max-width: 850px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 78px 0 72px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .preview-wrap {
+        max-width: 560px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .features {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .offer {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 34px;
+      }
+
+      .price-card {
+        max-width: 430px;
+        width: 100%;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        width: min(100% - 36px, 1160px);
+      }
+
+      .nav {
+        min-height: 66px;
+      }
+
+      .nav .button {
+        min-height: 42px;
+        padding: 0 15px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 65px 0 58px;
+      }
+
+      h1 {
+        font-size: clamp(43px, 13vw, 62px);
+      }
+
+      .hero-copy {
+        font-size: 16px;
+      }
+
+      .preview {
+        min-height: 340px;
+        padding: 20px;
+      }
+
+      .mock-title {
+        margin-top: 28px;
+        font-size: 29px;
+      }
+
+      .floating-note {
+        right: -5px;
+        bottom: 15px;
+        max-width: 170px;
+        padding: 13px;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .features,
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .feature {
+        padding: 25px;
+      }
+
+      .offer {
+        padding: 26px 20px;
+      }
+
+      .included {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="INTERACTUA, inicio">
+        <span class="brand-mark">ia</span><span>INTERACTUA</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="diseno-web.html">Diseño web</a>
+        <a href="#incluye">Qué incluye</a>
+        <a href="#plan">El plan</a>
+      </nav>
+      <a class="button"
+        href="https://wa.me/573132166717?text=Hola%2C%20quiero%20conocer%20el%20plan%20de%20p%C3%A1gina%20web."
+        target="_blank" rel="noopener">Hablemos por WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Una solución para tu negocio</span>
+          <h1>Tu negocio merece su propia <span>página web.</span></h1>
+          <p class="hero-copy">Muestra tus productos y servicios, comparte tu información y recibe consultas
+            directamente por WhatsApp. Nosotros nos encargamos de crear y mantener tu sitio.</p>
+          <div class="hero-actions">
+            <a class="button" href="#plan">Conocer el plan <span aria-hidden="true">→</span></a>
+            <a class="button secondary"
+              href="https://wa.me/573132166717?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web."
+              target="_blank" rel="noopener">Consultar por WhatsApp</a>
+          </div>
+          <p class="hero-note">Una presencia digital clara, práctica y pensada para tus clientes.</p>
+        </div>
+        <div class="preview-wrap" aria-label="Vista ilustrativa de una página web">
+          <div class="preview">
+            <div class="browser-dots"><i></i><i></i><i></i></div>
+            <div class="mock-brand">TU NEGOCIO</div>
+            <div class="mock-title">Lo que buscas, más cerca.</div>
+            <p class="mock-copy">Un espacio para presentar tu negocio, mostrar lo que ofreces y facilitar el contacto
+              con tus clientes.</p>
+            <span class="mock-button">Conoce nuestros productos</span>
+            <div class="mock-cards">
+              <div class="mock-card"></div>
+              <div class="mock-card"></div>
+              <div class="mock-card"></div>
+            </div>
+          </div>
+          <div class="floating-note"><strong>A tu medida</strong>Diseño adaptable para que tu página se vea bien en
+            celular, tableta y computador.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="incluye">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Lo esencial para estar en internet</span>
+          <h2>Todo lo necesario para <span class="accent-text">mostrar tu negocio.</span></h2>
+          <p>Una página útil no tiene que ser complicada. Organizamos la información para que tus clientes encuentren lo
+            que necesitan y sepan cómo contactarte.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-icon">▦</div>
+            <h3>Tu página web</h3>
+            <p>Un sitio diseñado para presentar tu negocio, tus servicios y la información más importante.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">▤</div>
+            <h3>Catálogo de hasta 50 productos</h3>
+            <p>Un espacio organizado para mostrar tus productos con fotografías y descripciones.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">↗</div>
+            <h3>Conexión con WhatsApp</h3>
+            <p>Botones de contacto para que tus clientes puedan hacer consultas y pedidos directamente contigo.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">▣</div>
+            <h3>Diseño adaptable</h3>
+            <p>Una experiencia cómoda desde celulares, tabletas y computadores.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">⌖</div>
+            <h3>Presencia en Google Maps</h3>
+            <p>Actualizamos la ficha de tu negocio en Google con información como ubicación, horarios, teléfono y página
+              web, para facilitar que tus clientes te encuentren.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">⌂</div>
+            <h3>Alojamiento web</h3>
+            <p>Tu página publicada y disponible en internet durante la vigencia del servicio.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">✎</div>
+            <h3>Soporte y actualizaciones</h3>
+            <p>Hasta 10 cambios sencillos al mes para mantener actualizada la información de tu sitio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Así de sencillo</span>
+          <h2>De la idea a tu página <span class="accent-text">en internet.</span></h2>
+          <p>Un proceso práctico, acompañado por INTERACTUA en cada etapa.</p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <div class="step-number">01</div>
+            <h3>Conocemos tu negocio</h3>
+            <p>Hablamos sobre lo que haces, qué necesitas mostrar y cómo quieres que te contacten.</p>
+          </article>
+          <article class="step">
+            <div class="step-number">02</div>
+            <h3>Diseñamos y construimos</h3>
+            <p>Organizamos el contenido y desarrollamos una página alineada con la identidad de tu negocio.</p>
+          </article>
+          <article class="step">
+            <div class="step-number">03</div>
+            <h3>Publicamos y te acompañamos</h3>
+            <p>Ponemos tu página en línea y te apoyamos con los ajustes sencillos incluidos en el plan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="plan">
+      <div class="container">
+        <div class="offer">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot"></span> Plan para pequeños negocios</span>
+            <h2>Tu negocio en internet, con un costo mensual claro.</h2>
+            <p class="offer-copy">Empieza con una página profesional sin tener que ocuparte de los aspectos técnicos del
+              alojamiento y el mantenimiento básico.</p>
+            <div class="included">
+              <span><b class="check">✓</b> Página web adaptable</span>
+              <span><b class="check">✓</b> Catálogo hasta 50 productos</span>
+              <span><b class="check">✓</b> Enlaces a WhatsApp</span>
+              <span><b class="check">✓</b> Alojamiento web</span>
+              <span><b class="check">✓</b> Soporte básico</span>
+              <span><b class="check">✓</b> Hasta 10 cambios sencillos al mes</span>
+            </div>
+          </div>
+          <div class="price-card">
+            <div class="price-label">Servicio mensual desde</div>
+            <div class="price">$39.900</div>
+            <div class="price-period">pesos colombianos / mes</div>
+            <div class="setup"><strong>Implementación inicial: $199.000</strong><br>Diseño, desarrollo y publicación de
+              tu página.</div>
+            <a class="button"
+              href="https://wa.me/573132166717?text=Hola%2C%20quiero%20contratar%20el%20plan%20de%20p%C3%A1gina%20web%20de%20INTERACTUA."
+              target="_blank" rel="noopener">Quiero mi página web <span aria-hidden="true">→</span></a>
+            <p class="fine-print">El alcance y los detalles del servicio se confirman antes de iniciar. Dominio propio,
+              si se requiere, sujeto a disponibilidad y costo de registro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="container">
+        <h2>Tu negocio tiene mucho que <span class="accent-text">mostrar.</span></h2>
+        <p>Hablemos de lo que necesitas y encontremos una forma práctica de llevar tu negocio a internet.</p>
+        <a class="button"
+          href="https://wa.me/573132166717?text=Hola%2C%20quiero%20llevar%20mi%20negocio%20a%20internet."
+          target="_blank" rel="noopener">Conversemos por WhatsApp <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">ia</span><span>INTERACTUA</span></a>
+      <span>Tecnología · Diseño · Estrategia</span>
+      <span>© 2026 INTERACTUA. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -963,6 +963,53 @@
                 class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
           </article>
         </div>
+
+
+
+        <!-- PROMOCIÓN: PÁGINAS WEB PARA NEGOCIOS -->
+        <div class="mt-space-xl">
+          <div
+            class="border-[0.25px] border-primary/40 p-space-lg md:p-space-xl rounded-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+
+            <div class="lg:col-span-8">
+              <span
+                class="font-label-sm text-label-sm tracking-widest text-primary uppercase block mb-space-sm font-semibold">
+                UNA SOLUCIÓN PARA TU NEGOCIO
+              </span>
+
+              <h3 class="font-headline-md text-headline-md text-on-surface font-semibold mt-space-md mb-space-sm">
+                Tu negocio también merece tener su propia página web.
+              </h3>
+
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Una página web con catálogo de productos, diseño adaptable y conexión directa a WhatsApp. Una solución
+                práctica para mostrar lo que haces y llegar a más clientes.
+              </p>
+            </div>
+
+            <div class="lg:col-span-4 flex flex-col gap-space-sm lg:items-start">
+              <span class="font-label-sm text-label-sm text-primary font-semibold">
+                PLANES DESDE
+              </span>
+
+              <span class="font-headline-lg text-headline-lg text-on-surface font-semibold">
+                $39.900 <span class="font-body-md text-body-md font-normal text-on-surface-variant">/ mes</span>
+              </span>
+
+              <a href="tu-pagina-web.html"
+                class="inline-flex items-center gap-2 bg-primary hover:bg-primary-container text-white px-6 py-3 rounded-full font-semibold transition-all duration-300">
+                Conocer el plan
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+        <!-- FIN PROMOCIÓN -->
+
+
+
+
       </section>
       <!-- SOLUCIONES Y MARCO DE EJECUCIÓN (METODOLOGÍA EN ACCIÓN) -->
       <section class="w-full bg-surface-container-low px-margin-mobile md:px-margin py-space-xl">
@@ -1191,6 +1238,91 @@
     </div>
   </footer>
   <script>document.getElementById('menu-toggle-home').addEventListener('click', function () { document.getElementById('mobile-menu-home').classList.toggle('hidden'); });</script>
+
+  <!-- POP-UP: PÁGINAS WEB PARA NEGOCIOS -->
+  <div id="popup-web" class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/50 p-4">
+
+    <div id="popup-web-content" role="dialog" aria-modal="true" aria-labelledby="popup-web-title"
+      class="relative w-full max-w-lg rounded-2xl bg-surface p-7 md:p-9 shadow-2xl">
+
+      <button id="popup-web-close" type="button" aria-label="Cerrar ventana"
+        class="absolute right-4 top-4 p-2 text-on-surface-variant hover:text-primary transition-colors">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+
+      <span class="font-label-sm tracking-widest text-primary uppercase font-semibold">
+        UNA SOLUCIÓN PARA TU NEGOCIO
+      </span>
+
+      <h2 id="popup-web-title" class="font-headline-lg text-headline-lg text-on-surface font-semibold mt-4 mb-3">
+        Tu negocio también merece su propia página web.
+      </h2>
+
+      <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Una página para mostrar tus productos, presentar tus servicios y recibir pedidos directamente por WhatsApp.
+      </p>
+
+      <div class="mt-6 mb-5">
+        <span class="block font-label-sm text-primary font-semibold mb-1">
+          PLANES DESDE
+        </span>
+        <span class="font-headline-lg text-headline-lg text-on-surface font-semibold">
+          $39.900
+        </span>
+        <span class="text-on-surface-variant"> / mes</span>
+      </div>
+
+      <a href="tu-pagina-web.html"
+        class="inline-flex w-full items-center justify-center gap-2 bg-primary hover:bg-primary-container text-white px-6 py-3 rounded-full font-semibold transition-all duration-300">
+        Conocer el plan
+        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+      </a>
+
+      <p class="text-xs text-on-surface-variant text-center mt-4">
+        Una solución de INTERACTUA para pequeños negocios.
+      </p>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const popup = document.getElementById('popup-web');
+      const closeButton = document.getElementById('popup-web-close');
+
+      if (!popup || !closeButton) return;
+
+      const storageKey = 'interactua-popup-web-visto';
+
+      if (sessionStorage.getItem(storageKey)) return;
+
+      function closePopup() {
+        popup.classList.add('hidden');
+        popup.classList.remove('flex');
+        sessionStorage.setItem(storageKey, '1');
+      }
+
+      closeButton.addEventListener('click', closePopup);
+
+      popup.addEventListener('click', function (event) {
+        if (event.target === popup) closePopup();
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && !popup.classList.contains('hidden')) {
+          closePopup();
+        }
+      });
+
+      setTimeout(function () {
+        popup.classList.remove('hidden');
+        popup.classList.add('flex');
+      }, 5000);
+    })();
+  </script>
+  <!-- FIN POP-UP -->
+
+
 </body>
 
 </html>
