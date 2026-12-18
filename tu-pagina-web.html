@@ -654,6 +654,20 @@
         text-align: center;
       }
     }
+
+    .header-logo {
+      height: 2rem;
+      width: auto;
+      max-width: none;
+      object-fit: contain;
+      display: block;
+    }
+
+    @media (min-width: 640px) {
+      .header-logo {
+        height: 2.5rem;
+      }
+    }
   </style>
 </head>
 
@@ -661,7 +675,7 @@
   <header class="topbar">
     <div class="container nav">
       <a class="brand" href="index.html" aria-label="INTERACTUA, inicio">
-        <span class="brand-mark">ia</span><span>INTERACTUA</span>
+        <img src="images/LC1 (2).png" alt="INTERACTUA" width="848" height="185" class="header-logo" />
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="index.html">Inicio</a>
